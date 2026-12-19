@@ -64,3 +64,29 @@ AI connectivity requires a working Gemini credential. The hosted application acc
 ## Project background
 
 StudyMate AI was designed around student needs and developed with AI-assisted coding. The project is suitable for demonstrating requirements gathering, UI iteration, scheduling logic, document organization, API integration, testing and deployment. Third-party components retain their respective licenses.
+
+## Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.jpg)
+
+### Subjects and Syllabus
+![Syllabus](screenshots/syllabus.jpg)
+
+### Unit Progress Tracking
+![Unit Checklist](screenshots/unit-checklist.jpg)
+
+### Study Planner
+![Study Planner](screenshots/planner.jpg)
+
+### Rich Text Notes Editor
+![Notes Editor](screenshots/notes.jpg)
+
+### AI Learning Assistant
+![AI Assistant](screenshots/ai-assistant.jpg)
+
+### Study Timer
+![Study Timer](screenshots/timer.jpg)
+
+### Custom Question Paper Generator
+![Question Paper Generator](screenshots/question-papers.jpg)
